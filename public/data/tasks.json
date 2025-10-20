@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "text": "Comprar pan",
+    "reminder": "2025-10-19T04:48:01.145Z",
+    "done": false
+  },
+  {
+    "id": 2,
+    "text": "Estudiar PWA",
+    "reminder": "2025-10-19T04:48:01.145Z",
+    "done": false
+  }
+]
